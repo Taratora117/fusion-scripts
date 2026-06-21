@@ -1,0 +1,10 @@
+{
+	"autodeskProduct":	"Fusion",
+	"type":	"script",
+	"author":	"Alexander Hadjikrastev",
+	"description":	{
+		"":	"Generate sketch spline from a CSV file"
+	},
+	"version":	"V1.0",
+	"supportedOS":	"windows|mac",
+}
